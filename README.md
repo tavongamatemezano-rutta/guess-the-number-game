@@ -79,3 +79,6 @@ This creates a visual progression system that reflects difficulty scaling.
 
 ---
 
+### To Access Code
+https://github.com/tavongamatemezano-rutta/guess-the-number-game/tree/main
+
